@@ -1,5 +1,5 @@
 @regression
-Feature: Login Functionality
+Feature: Login Functionality tests for eCommerce website
   Scenario: Successful login with valid credentials
     Given I visit the eCommerce website
     When I enter valid username and password on Ecommerce login Page
